@@ -1,0 +1,22 @@
+{
+ "name": "Entraînement TOEIC",
+ "short_name": "TOEIC",
+ "lang": "fr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#ffb9a8",
+ "theme_color": "#ffb9a8",
+ "icons": [
+  {
+   "src": "icon.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
